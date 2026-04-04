@@ -20,19 +20,34 @@
   <depend>nav_msgs</depend>
   <depend>tf2</depend>
   <depend>tf2_geometry_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_sensor_msgs</depend>
   <depend>geometry_msgs</depend>
   <depend>nav2_core</depend>
   <depend>nav2_costmap_2d</depend>
   <depend>nav2_behaviors</depend>
+  <depend>nav2_voxel_grid</depend>
   <depend>pluginlib</depend>
+  <depend>visualization_msgs</depend>
+  <depend>laser_geometry</depend>
+  <depend>map_msgs</depend>
+  <depend>message_filters</depend>
+  <depend>std_srvs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>angles</depend>
+  <depend>builtin_interfaces</depend>
+  <depend>action_msgs</depend>
 
   <test_depend>ament_lint_auto</test_depend>
-  <test_depend>ament_lint_common</test_depend>
   <test_depend>ament_cmake_clang_format</test_depend>
+  <test_depend>ament_cmake_clang_tidy</test_depend>
   <test_depend>ament_cmake_black</test_depend>
+  <test_depend>ament_cmake_xmllint</test_depend>
+  <test_depend>ament_cmake_copyright</test_depend>
 
   <export>
     <build_type>ament_cmake</build_type>
     <nav2_core plugin="${prefix}/behavior_plugin.xml" />
+    <nav2_costmap_2d plugin="${prefix}/costmap_plugins.xml" />
   </export>
 </package>
